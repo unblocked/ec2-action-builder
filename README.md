@@ -1,4 +1,25 @@
-# EC2 Github Action Builder
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ec2_action_builder">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">EC2 Github Action Builder</h3>
+  </a>
+</p>
+
+<p align="center">
+  This is a custom GitHub action to provision and manage self-hosted runners using AWS EC2 On-Demand and/or Spot instances.
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ec2_action_builder"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=ec2_action_builder"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=ec2_action_builder"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ec2_action_builder"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 ## IMPORTANT NOTE: NextChapterSoftware Github Org has been renamed to "unblocked"
 
